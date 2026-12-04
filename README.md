@@ -1,28 +1,30 @@
-# Andex · 手机上的 Codex
+# Andex · Codex for Android
 
-Andex 是一款为 Android 手机和平板开发的独立编码工作站。它在设备上运行 OpenAI Codex App Server。用自己的 ChatGPT 账户登录后，可以直接问问题，也可以打开一个项目，让 Codex 阅读代码、修改文件，再逐项查看改动。日常使用无需连接电脑。
+**English** · [简体中文](README.zh-CN.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [हिन्दी](README.hi.md)
 
-**[下载 Android 安装包](https://github.com/chessyuan/Andex/releases/latest/download/Andex.apk)** · [查看版本说明](https://github.com/chessyuan/Andex/releases)
+Andex is an independent AI coding assistant for Android phones and tablets. It runs the OpenAI Codex App Server on your device. Sign in with your ChatGPT account, open a project, and ask Codex to explain a function or edit a file. You can review the diff right on your phone.
 
-## 可以用它做什么
+**[Download the Android APK](https://github.com/chessyuan/Andex/releases/latest/download/Andex.apk)** · [Release notes and checksums](https://github.com/chessyuan/Andex/releases/latest)
 
-| 用途 | 在手机上怎么用 |
+## What you can do
+
+| Task | How it works on Android |
 | --- | --- |
-| 随手问，接着聊 | 支持文字、附件和语音草稿，历史对话保存在设备上。模型和推理强度按当前账户提供的选项选择。 |
-| 读代码、做小改动 | 打开项目，从聊天顶部进入文件、终端或变更视图。可以先请 Codex 解释一段代码，再让它修改，并用 diff 检查结果。 |
-| 查文档、用内置指南 | 随包提供 158 项指南，覆盖开发、前端、云平台、数据分析和科研。聊天会按任务读取需要的内容。可直接查询 OpenAI 开发文档和 Context7。 |
-| 做评审和定时任务 | 可以从项目会话发起只读代码评审，也可以把重复工作设为定时任务，为任务选择项目和可使用的工具。后台执行受 Android 电源管理影响。 |
-| 接入设备和其他服务 | 按需授权共享文件、照片等 Android 功能，或在设置里连接自己的服务。项目支持只读、标准和完全访问模式。 |
-| 在移动场景输入 | 支持中英文界面和手机、平板布局。语音可用系统听写，下载 Whisper Base 模型后也可以离线转录。转录文字可先编辑再发送。 |
+| Read and edit code | Open the project name at the top of a chat to browse files, use the terminal, or review changes. Ask why a function behaves a certain way, then check the proposed fix line by line. |
+| Chat on the go | Send text or attachments, or dictate a draft and edit it before sending. Chat history stays on the device. Choose from the models and reasoning levels available to your account. |
+| Look up documentation | Query OpenAI developer documentation and Context7 from a chat. Andex includes 158 guides covering software development, frontend design, cloud platforms, data analysis, and research. |
+| Review and schedule work | Start a read-only code review or schedule a recurring task. Choose its project and permitted tools. Android power management can affect when background tasks run. |
+| Connect tools and services | Connect services that use the Model Context Protocol (MCP) in Settings. Grant access to shared files or photos when needed, and choose read-only, standard, or full access for each project. |
+| Use voice input | Use system dictation, or download the Whisper Base model for offline transcription. The app interface is available in English and Simplified Chinese, with layouts for phones and tablets. |
 
-## 安装与使用
+## Install and start a project
 
-1. 在 Android 10 或更高版本的 64 位设备上下载并打开 `Andex.apk`。支持 ARM64 手机和平板，以及 x86_64 Android 环境。按系统提示允许当前来源安装应用。
-2. 打开 Andex，使用自己的 ChatGPT 账户完成官方登录。Codex 模型对话和在线文档查询需要联网。
-3. 普通问题可以直接开聊。处理文件时选择项目，按需要授予 Android 文件权限。可以先试试「解释这个项目的目录结构」。
+1. Open `Andex.apk` on a 64-bit device running Android 10 or later. ARM64 phones and tablets and x86_64 Android environments are supported. If prompted, allow installation from the app you used to open the download.
+2. Sign in to ChatGPT through the official sign-in flow. Model conversations and online documentation lookups require an internet connection.
+3. Start a chat, or open a project and grant the file access you need. Try asking “How is this project organized?” before making your first edit.
 
-主安装包提供项目文件操作与基础 Android 命令。通用 Linux 终端、Python、Node.js、Git 和手机本地编译需要另装与应用同签名的 Linux 工具包。此版本的公开下载提供主应用，已有个人测试环境的用户可继续通过原交付渠道更新。
+The main APK includes project file operations and basic Android shell commands. A general Linux shell, Python, Node.js, Git, and on-device compilation require a separate Linux tool pack signed with the same key. The public release contains the main app.
 
-后续正式版可用同一渠道的 APK 覆盖安装。使用早期内部版的用户请沿用原升级渠道，以保留本机项目和会话。
+To update, install the new APK over the version from the same distribution channel. Early internal-build users can keep their projects and chats by using their original update channel.
 
-Andex 由独立开发者维护。Codex 和 ChatGPT 是 OpenAI 的产品。第三方许可证及适用的对应源码随 APK 附带，也可在每个版本的发布页下载。
+Andex is independently maintained. Codex and ChatGPT are OpenAI products. Third-party notices and applicable source archives are included in the APK and on the [release page](https://github.com/chessyuan/Andex/releases/latest).
